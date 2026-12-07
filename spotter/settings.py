@@ -23,7 +23,7 @@ load_dotenv()
 # GEMINI_API_KEY = env('GEMINI_API_KEY') 
 
 GROQ_API_KEY = os.getenv('GROQ_API_KEY')
-GROQ_MODEL = "llama-3.3-70b-versatile"  # best free model 
+GROQ_MODEL = "openai/gpt-oss-120b"  # best free model 
 
 cloudinary.config(
     cloud_name=os.getenv("CLOUDINARY_CLOUD_NAME"),
